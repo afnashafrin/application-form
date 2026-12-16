@@ -77,4 +77,5 @@ Health-Insurance-Form/
 The purpose of this project is to practice HTML form elements, input types, tables, and CSS styling while creating a structured health insurance application form.
 
 ## Author
+**Afna sarin**
 Created as a frontend development practice project.
