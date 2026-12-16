@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>form</title>
+    </head>
+    <link rel="stylesheet" href="form.css">
+    <body>
+        <h1>Application Form</h1>
+        <form>
+           <div class="general">
+           <h2>A.General Questions</h2>
+           <label for="name">Proposed Insured's Name:</label>
+           <input type="text" placeholder="Enter Your Name"><br><br>
+           <label for="dob">Birth Date:</label>
+           <input type="date">
+            <label for="gender">Gender:</label>
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+            <input type="radio" name="gender" value="others"> Others <br><br>
+            <label for="address">Address:</label>
+            <input type="text" placeholder="Enter Your Address"><br><br>
+            <label for="phone">Phone Number: </label>
+            <input type="tel" maxlength="10" pattern="[0-9]{10}" oninput="this.value = this.value.replace(/[^0-9]/g, '')" placeholder="Enter Your Phone Number">
+            <label for="email">Email Address: </label>
+            <input type="email" placeholder="Enter Your Email Address"><br><br>
+            <label for="ID">ID Number: </label>
+            <input type="tel" placeholder="Enter ID Number">
+            <label for="Social">Social Security Number: </label>
+            <input type="tel" placeholder="Enter Social Security Number" maxlength="10"><br><br>
+            <label for="status">Status: </label>
+            <input type="radio" name="status" value="Single"> Single
+            <input type="radio" name="status" value="Married"> Married
+            <input type="radio" name="status" value="Divorced"> Divorced <br><br>
+            <label for="occupation">Occupation: </label>
+            <input type="text">
+            <label for="retire">Are You Retiree? </label>
+            <input type="radio" name="retire" value="Yes"> Yes
+            <input type="radio" name="retire" value="No"> No
+           </div>
+           <div class="health">
+           <h2>B.Type Of Health Coverage</h2>
+           <div class="box1">
+            <div>
+           <label for="employee">Employee</label>
+           <input type="radio" name="employee" value="yes"> Yes
+           <input type="radio" name="employee" value="no"> No <br><br>
+           <label for="plan">Plan Choice: </label>
+           <!-- <input type="text"> -->
+            </div>
+            <div>
+           <label for="spouse">Spouse: </label>
+           <input type="radio" id="spouse" value="yes">Yes 
+           <input type="radio" id="spouse" value="no">No <br><br>
+           <label for="plan">Plan Choice: </label>
+           <!-- <input type="text"> -->
+            </div>
+            <div>
+           <label for="children">Children: </label>
+           <input type="radio" id="children" value="yes">Yes 
+           <input type="radio" id="children" value="no">No <br><br>
+           <label for="plan">Plan Choice: </label>
+           <!-- <input type="text"> -->
+           </div>
+           </div>
+           <p>Complete if Spouse / Children are Proposed for the Insurance: </p>
+           </div>
+           <div class="box2">
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>SSN No</th>
+            <th>Relationship to proposed insured</th>
+            <th>Birth Date</th>
+            <th>Age</th>
+            <th>Sex</th>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+    </table>
+</div>
+        <div>
+            <h2>C.The Policy</h2>
+            <div>
+            <label for="units">Units</label>
+            <input type="text" class="line1">
+            <label for="annual">Annual Premium: </label>
+            <input type="text" class="line1"><br><br>
+            </div>
+            <div>
+            <label for="payment">Payment Mode:</label>
+            <input type="radio" value="payment">Annual
+            <input type="radio" value="payment">Semi-Annual
+            <input type="radio" value="payment">Monthly PAT (complete PAT card)
+            </div>
+            <div>
+            <label for="cash">Cash with Application: $</label>
+            <input type="text" class="line2"><br><br>
+            <label for="Premium">Planned modal Premium: $</label>
+            <input type="text" class="line2">
+            </div>
+            <div class="bottom">
+    <div class="terms">
+        <h3>Terms & Conditions</h3>
+        <p>
+            Improvement should be measured regularly and assessed in
+            order for you to know what's beneficial and what is not.
+            This will help you set new targets.
+        </p>
+    </div>
+    <div class="signature">
+        <label>Signature:</label>
+        <input type="text" class="sign"><br><br>
+        <div class="date">
+            <label>Date:</label>
+            <input type="text">
+        </div>
+    </div>
+</div>
+        </div>
+        <button onclick="submit">Apply</button>
+        </form>
+        </div>
+    </body>
+</html>
